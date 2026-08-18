@@ -54,27 +54,13 @@ export default function Footer() {
 
   return (
     <>
-      {/* Call Button */}
-      <div className="fixed bottom-6 right-4 sm:right-6 z-40 flex flex-col gap-3 items-end">
-        <a href="tel:7057993990" aria-label="Call Now" className="group flex items-center gap-3 cursor-pointer">
-          <span className="hidden sm:block opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all duration-200 bg-white text-text-dark text-xs font-semibold px-3 py-1.5 rounded-full shadow-md whitespace-nowrap border border-border">
-            Call: 70579 93990
-          </span>
-          <div className="w-12 h-12 bg-primary hover:bg-primary-dark hover:scale-110 rounded-full flex items-center justify-center shadow-lg transition-all duration-200">
-            <svg className="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-            </svg>
-          </div>
-        </a>
-      </div>
-
+    
       {/* Back to Top Button */}
       <button
         onClick={scrollToTop}
         aria-label="Back to top"
-        className={`fixed bottom-6 left-4 sm:left-6 z-40 w-10 h-10 bg-white border border-border rounded-full flex items-center justify-center shadow-md hover:shadow-lg hover:bg-primary hover:border-primary text-text-body hover:text-white transition-all duration-300 cursor-pointer ${
-          scrollToTopVisible ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
-        }`}
+        className={`fixed bottom-6 left-4 sm:left-6 z-40 w-10 h-10 bg-white border border-border rounded-full flex items-center justify-center shadow-md hover:shadow-lg hover:bg-primary hover:border-primary text-text-body hover:text-white transition-all duration-300 cursor-pointer ${scrollToTopVisible ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
+          }`}
       >
         <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
           <path strokeLinecap="round" strokeLinejoin="round" d="M5 15l7-7 7 7" />
@@ -107,7 +93,7 @@ export default function Footer() {
                 </svg>
                 <span className="text-[11px] text-white/70 font-medium">NABH Accredited Hospital</span>
               </div>
-              
+
               {/* Social Icons */}
               {/* <div className="flex items-center gap-3">
                 {['facebook', 'instagram', 'youtube', 'whatsapp'].map(social => (
